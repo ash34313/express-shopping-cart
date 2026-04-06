@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Express Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Express Shopping Cart</h1>
+    </header>
+
+    <main>
+        <section class="products">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>Coding Mouse</h3>
+                    <p>$25.00</p>
+                    <button onclick="addToCart({id: 1, name: 'Coding Mouse', price: 25})">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <h3>Mechanical Keyboard</h3>
+                    <p>$100.00</p>
+                    <button onclick="addToCart({id: 2, name: 'Mechanical Keyboard', price: 100})">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <h3>Privacy Screen</h3>
+                    <p>$40.00</p>
+                    <button onclick="addToCart({id: 3, name: 'Privacy Screen', price: 40})">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <aside class="cart-container">
+            <h2>Your Cart</h2>
+            <div id="cart-items">
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="cart-actions">
+                <button id="clear-cart-btn" class="secondary">Clear Cart</button>
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
